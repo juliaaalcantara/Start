@@ -1,0 +1,35 @@
+body{
+    min-height: 100vh;
+}
+
+header{
+    background-color: rgb(238, 197, 238);
+    position: relative;
+    min-height: 30vh;
+}
+
+header nav a{
+    color: black;
+}
+
+header nav a:hover{
+    color: white;
+}
+main{
+    background-color: aliceblue;
+    position: relative;
+    min-height: 50vh;
+}
+footer{
+    background-color: rgb(238, 197, 238);
+    position: relative;
+    min-height: 20vh;
+}
+
+footer a {
+    color: black;
+}
+
+footer a:hover {
+    color: aliceblue;
+}
